@@ -10,6 +10,7 @@ are kept in sync. Full release notes for each tag live at
 
 ### Changed
 
+- `AGENTS.md` is the single agent-rules file; `CLAUDE.md` imports it with `@AGENTS.md`.
 - The repo moved from `promptmetrics/hubspot-claude` to `pronovahq/hubspot-claude` on 2026-11-24. Links, badges, the
   install command and the manifest URLs point to the new address. The old address redirects.
 

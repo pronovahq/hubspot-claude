@@ -64,7 +64,7 @@ Run `/sync-prd` to reconcile the PRD against recent commits and current code.
 - `docs/superpowers/specs/` — design specs (original agent design, blueprint learning loop)
 - `docs/adr/` — architectural decision records
 - `docs/BLUEPRINTS.md` — blueprint format spec and review checklist
-- `CLAUDE.md` — mirror of this guidance; keep the two consistent when editing
+- `CLAUDE.md` — imports this file (`@AGENTS.md`); edit the rules here
 
 ## Skills
 
